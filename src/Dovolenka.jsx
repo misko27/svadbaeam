@@ -23,20 +23,21 @@ const DRIVE_FOLDER = "https://drive.google.com/drive/folders/1_V2MJ83ogQaJXQ1D1M
 const DOCS = [
   { cat: "Lety", title: "Air France · Michal", note: "Elektronická_letenka.pdf", file: "", url: DRIVE_FOLDER },
   { cat: "Lety", title: "Air France · Eva", note: "Elektronická_letenka (1).pdf", file: "", url: DRIVE_FOLDER },
-  { cat: "Lety", title: "LATAM · Lima → Cusco", note: "28.11., 8:05 · LA2130 · boarding pass ešte nemáme, bude tu po online check-ine", file: "", url: "https://www.latamairlines.com/uy/en/my-trips" },
+  { cat: "Lety", title: "LATAM · Lima → Cusco", note: "28.11., 21:10 · LA2200 (prebookované z LA2130 kvôli meškaniu Air France) · letené", file: "", url: "https://www.latamairlines.com/uy/en/my-trips" },
   { cat: "Lety", title: "LATAM · Arequipa → Lima", note: "10.12., 11:25 · LA2124 · boarding pass po online check-ine", file: "", url: "https://www.latamairlines.com/uy/en/my-trips" },
   { cat: "Machu Picchu", title: "1-A Montaña · 7:00 · oboch", note: "Boletos_3106805 (1).pdf", file: "", url: DRIVE_FOLDER },
   { cat: "Machu Picchu", title: "3-B dolná citadela · 12:00 · oboch", note: "Boletos_3106812 (1).pdf", file: "", url: DRIVE_FOLDER },
   { cat: "Vlaky", title: "PeruRail · oba vlaky · oboch", note: "PeruRail_WEB3242904_aktualne.pdf · Vistadome 30.11. + Expedition 1.12. · Eva už ako Paska s novým pasom", file: "", url: DRIVE_FOLDER },
   { cat: "Machu Picchu", title: "Bus Consettur", note: "hore k Machu Picchu", file: "", url: "" },
   { cat: "Presuny", title: "Inka Express · Cusco → Puno", note: "potvrdené · Pi 4.12., zraz 5:40, odchod 6:10 · Av. Alameda Pachacútec 499-B · #916497 · lístok v e-maile", file: "", url: "" },
-  { cat: "Ubytovanie", title: "Lima · A y J Familia (oproti letisku)", note: "27.–28.11. · Booking.com, bezplatné zrušenie · s odvozom z/na letisko", file: "", url: "" },
+  { cat: "Presuny", title: "Pachakutik Tours · Puno → Colca → Arequipa", note: "6.–7.12. · hotel Pozo del Cielo · 100 USD/os. (50 % kartou, zvyšok v hotovosti) · vyzdvihnutie Sol Plaza 6:00–6:15 · koniec Calle Zela, Arequipa ~17:00 · WhatsApp +51 940 886 674", file: "", url: "" },
+  { cat: "Ubytovanie", title: "Paríž · hotel od Air France", note: "27.–28.11. · namiesto Limy (meškanie AF), Lima A y J Familia zrušená zadarmo", file: "", url: "" },
   { cat: "Ubytovanie", title: "Ollantaytambo · Picaflor Tambo Guest House", note: "28.–30.11. · Booking.com, bez možnosti vrátenia peňazí", file: "", url: "" },
   { cat: "Ubytovanie", title: "Aguas Calientes · Hotel Horizonte", note: "Booking.com_ Potvrdenie.pdf · 30.11.–1.12.", file: "", url: DRIVE_FOLDER },
   { cat: "Ubytovanie", title: "Cusco · Cusco Bed and Breakfast", note: "1.–4.12. · Booking.com · Calle Unión 140", file: "", url: "" },
+  { cat: "Ubytovanie", title: "Arequipa · Los Andes Bed & Breakfast", note: "7.–10.12. · Booking.com · Calle La Merced 123", file: "", url: "" },
   { cat: "Ubytovanie", title: "Puno · Sol Plaza Hotel", note: "4.–6.12. · Booking.com · Queen Room, ~81 € spolu", file: "", url: "" },
-  { cat: "Ubytovanie", title: "Chivay", note: "6.–7.12.", file: "", url: "" },
-  { cat: "Ubytovanie", title: "Arequipa", note: "7.–10.12.", file: "", url: "" },
+  { cat: "Ubytovanie", title: "Chivay · Pozo del Cielo", note: "6.–7.12. · v cene výletu Pachakutik", file: "", url: "" },
   { cat: "Ubytovanie", title: "Lima Miraflores / Barranco", note: "10.–11.12.", file: "", url: "" },
   { cat: "Ostatné", title: "Cestovné poistenie · asistenčná karta", note: "uzavreté 15.11. · číslo na asistenčnú službu pri úraze/chorobe", file: "", url: DRIVE_FOLDER },
   { cat: "Doklady totožnosti", title: "Sobášny list", note: "k Eviným lístkom na MP a vlaky (sú na meno Kubačková)", file: "", url: DRIVE_FOLDER },
@@ -48,17 +49,8 @@ const DOCS = [
 // `map` = čo sa hľadá v Google Maps (preklik pri každej zastávke, na oboch verziách stránky)
 // `from`/`to` = noc príchodu a deň odchodu; podľa nich sa zvýrazní, kde práve sme.
 const STOPS = [
-  {
-    place: "Lima", sub: "pri letisku", map: "Aeropuerto Internacional Jorge Chávez, Lima, Peru", nights: 1, dates: "27.–28.11.", from: "2026-11-27", to: "2026-11-28",
-    hotel: {
-      name: "Across from Lima Airport – A y J Familia",
-      address: "Manzana G 60, Lote 1, Sector 5, Urb. Bocanegra, Callao",
-      phone: "+51 955 142 101",
-      maps: "https://www.google.com/maps/search/?api=1&query=Across+from+Lima+Airport+A+y+J+Familia+Bocanegra+Callao",
-      info: "Príchod 11:00–24:00, odchod do 10:00 · odvoz z/na letisko (taxi) · Booking.com",
-    },
-  },
-  { place: "Posvätné údolie", sub: "Ollantaytambo", map: "Ollantaytambo, Peru", nights: 2, dates: "28.–30.11.", from: "2026-11-28", to: "2026-11-30", hotel: { name: "Picaflor Tambo Guest House", info: "Príchod od 13:00 · Booking.com" } },
+  { place: "Paríž", sub: "meškanie Air France", map: "Aéroport Paris-Charles de Gaulle", nights: 1, dates: "27.–28.11.", from: "2026-11-27", to: "2026-11-28", notPeru: true, hotel: { name: "Hotel pri letisku od Air France", info: "Prestup na Limu sme nestihli, AF nás prebookoval na ďalší deň." } },
+  { place: "Posvätné údolie", sub: "Ollantaytambo", map: "Ollantaytambo, Peru", nights: 2, dates: "28.–30.11.", from: "2026-11-28", to: "2026-11-30", hotel: { name: "Picaflor Tambo Guest House", info: "Príchod v noci ~0:30 (let LA2200) · Booking.com" } },
   {
     place: "Aguas Calientes", sub: "Machu Picchu", map: "Machu Picchu, Peru", nights: 1, dates: "30.11.–1.12.", from: "2026-11-30", to: "2026-12-01",
     hotel: {
@@ -71,23 +63,22 @@ const STOPS = [
   },
   { place: "Cusco", map: "Plaza de Armas, Cusco, Peru", nights: 3, dates: "1.–4.12.", from: "2026-12-01", to: "2026-12-04", hotel: { name: "Cusco Bed and Breakfast", address: "Calle Unión 140", maps: "https://www.google.com/maps/search/?api=1&query=Cusco+Bed+and+Breakfast+Calle+Union+140+Cusco", info: "Príchod od 11:00, odchod do 9:00 · Booking.com" } },
   { place: "Puno", sub: "Titicaca", map: "Puno, Peru", nights: 2, dates: "4.–6.12.", from: "2026-12-04", to: "2026-12-06", hotel: { name: "Sol Plaza Hotel", info: "Queen Room · ~81 € za 2 noci · Booking.com" } },
-  { place: "Colca", sub: "Chivay", map: "Cañón del Colca, Peru", nights: 1, dates: "6.–7.12.", from: "2026-12-06", to: "2026-12-07" },
-  { place: "Arequipa", map: "Plaza de Armas, Arequipa, Peru", nights: 3, dates: "7.–10.12.", from: "2026-12-07", to: "2026-12-10" },
+  { place: "Colca", sub: "Chivay", map: "Cañón del Colca, Peru", nights: 1, dates: "6.–7.12.", from: "2026-12-06", to: "2026-12-07", hotel: { name: "Pozo del Cielo", info: "V cene výletu Pachakutik Tours (Puno → Colca → Arequipa)" } },
+  { place: "Arequipa", map: "Plaza de Armas, Arequipa, Peru", nights: 3, dates: "7.–10.12.", from: "2026-12-07", to: "2026-12-10", hotel: { name: "Los Andes Bed & Breakfast", address: "Calle La Merced 123", maps: "https://www.google.com/maps/search/?api=1&query=Los+Andes+Bed+and+Breakfast+Calle+La+Merced+123+Arequipa", info: "Príchod 12:00–23:30, odchod do 11:00 · Booking.com" } },
   { place: "Lima", sub: "Miraflores / Barranco", map: "Barranco, Lima, Peru", nights: 1, dates: "10.–11.12.", from: "2026-12-10", to: "2026-12-11" },
-  { place: "Viedeň", sub: "u rodiny", map: "Wien, Österreich", nights: 1, dates: "12.–13.12.", from: "2026-12-12", to: "2026-12-13" },
+  { place: "Viedeň", sub: "u rodiny", map: "Wien, Österreich", nights: 1, dates: "12.–13.12.", from: "2026-12-12", to: "2026-12-13", notPeru: true },
 ];
 
 const FLIGHTS = [
   {
     status: "done", from: "VIE", to: "LIM", fromCity: "Viedeň", toCity: "Lima",
-    date: "Pi 27.11.", time: "6:15 → 16:55", carrier: "Air France", via: "AF1239 → CDG 8:35 · prestup 1:50 (2F → 2E) · AF0500 10:25",
-    note: "Na letisku ~4:15, odbavenie končí 5:35. 1× 23 kg na osobu.",
+    date: "Pi 27.11. → So 28.11.", time: "→ 16:55 (+1)", carrier: "Air France", via: "AF1239 meškal (10:45), prestup nestihnutý · noc v Paríži · AF0500 So 28.11. CDG 10:10 → LIM 16:55",
+    note: "Nárok EU261 600 €/os. – účtenky schovať, uplatniť po návrate.",
   },
   {
     status: "done", from: "LIM", to: "CUZ", fromCity: "Lima", toCity: "Cusco",
-    date: "So 28.11.", time: "8:05 → 9:30", carrier: "LATAM", via: "LA2130 · priamy",
-    note2: "Boarding pass zatiaľ nemáme – nájdeš ho v LATAM „My trips“ po online check-ine.",
-    note: "Eva: aktualizovať číslo nového pasu v rezervácii alebo pri check-ine",
+    date: "So 28.11.", time: "21:10 → 22:30", carrier: "LATAM", via: "LA2200 · priamy (pôvodne LA2130 8:05)",
+    note: "Prebookované kvôli meškaniu Air France, doplatok ~48 €/os.",
   },
   {
     status: "done", from: "AQP", to: "LIM", fromCity: "Arequipa", toCity: "Lima",
@@ -102,17 +93,17 @@ const FLIGHTS = [
 ];
 
 const DAYS = [
-  { date: "2026-11-27", label: "Pi 27.11.", place: "Viedeň → Lima", text: "Odlet, prestup v Paríži, prílet večer. Noc v hoteli pri letisku.", tags: ["✈ 6:15 VIE"] },
-  { date: "2026-11-28", label: "So 28.11.", place: "Posvätné údolie", text: "Ráno let do Cusca, taxi rovno dole do údolia (~1,5 h). Pomalý deň na aklimatizáciu, pri dobrom pocite trh a ruiny v Pisacu.", tags: ["✈ 8:05 LATAM"] },
+  { date: "2026-11-27", label: "Pi 27.11.", place: "Viedeň → Lima", text: "Odlet z Viedne s meškaním, prestup v Paríži sme nestihli. Noc v Paríži v hoteli od Air France.", tags: ["✈ VIE → CDG"] },
+  { date: "2026-11-28", label: "So 28.11.", place: "Lima → Posvätné údolie", text: "Let Paríž → Lima, večer hneď ďalej do Cusca a autom do Ollantaytamba, príchod okolo polnoci.", tags: ["✈ 10:10 CDG → 16:55 LIM", "✈ 21:10 LIM → 22:30 CUZ"] },
   { date: "2026-11-29", label: "Ne 29.11.", place: "Posvätné údolie", text: "Chinchero (kostol, tkáčske družstvá), Moray (kruhové terasy), soľné polia Maras." },
   { date: "2026-11-30", label: "Po 30.11.", place: "Aguas Calientes", text: "Dopoludnia pevnosť a mesto Ollantaytambo, potom vlakom do Aguas Calientes. Spíme v Hotel Horizonte.", privText: "Na stanici do 12:25. Veľké batohy berieme so sebou: limit 1 batoh do 8 kg, navyše doplatok Ollantaytambo ~5 USD (do 12 kg) / ~10 USD (do 23 kg) za kus, alebo úschova na stanici zadarmo. Na stanicu s rezervou.", tags: ["🚆 12:55 → 14:25 Vistadome"], privTags: ["vozeň A · 5, 6"] },
   { date: "2026-12-01", label: "Ut 1.12.", place: "Machu Picchu → Cusco", text: "Bus Consettur hore (vyraziť ~6:00). Machu Picchu Mountain, potom dolná citadela. Večer vlakom priamo do Cusca (San Pedro).", tags: ["⛰ 1-A 7:00", "3-B 12:00", "🚆 16:43 → 21:23"], privTags: ["vozeň F · 39, 40"], highlight: true },
-  { date: "2026-12-02", label: "St 2.12.", place: "Cusco", text: "Plaza de Armas, katedrála, Qorikancha, štvrť San Blas, trh San Pedro. Večer dobrá reštaurácia." },
-  { date: "2026-12-03", label: "Št 3.12.", place: "Cusco", text: "Ráno Sacsayhuamán a okolité ruiny, poobede Museo de Arte Precolombino alebo kurz varenia či čokolády." },
+  { date: "2026-12-02", label: "St 2.12.", place: "Cusco", text: "Pokojný deň v meste: trh San Pedro, Plaza de Armas, San Blas, Museo Inka a Museo Machu Picchu (Casa Concha)." },
+  { date: "2026-12-03", label: "Št 3.12.", place: "Rainbow Mountain", text: "Celodenný výlet na Dúhovú horu Vinicunca (~5 000 m), odchod skoro ráno, večer späť v Cusku.", tags: ["⛰ Vinicunca"] },
   { date: "2026-12-04", label: "Pi 4.12.", place: "Cusco → Puno", text: "Turistický bus Inka Express (~10 h) so zastávkami: Andahuaylillas, Raqchi, La Raya, Pukara.", privText: "Zraz 5:40 na Av. Alameda Pachacútec 499-B (taxíkom z hotela).", tags: ["🚌 6:10 Inka Express"], privTags: ["#916497"] },
   { date: "2026-12-05", label: "So 5.12.", place: "Titicaca", text: "Loďou na Uros a Taquile, obed u miestnych, večer späť v Pune." },
-  { date: "2026-12-06", label: "Ne 6.12.", place: "Puno → Colca", text: "Bus (~6 h) cez náhornú plošinu a priesmyk Patapampa (~4 900 m). Poobede termály La Calera." },
-  { date: "2026-12-07", label: "Po 7.12.", place: "Colca → Arequipa", text: "Skoro ráno kondory na Cruz del Cóndor, dedinky Yanque a Maca, poobede presun do Arequipy (~3–4 h)." },
+  { date: "2026-12-06", label: "Ne 6.12.", place: "Puno → Colca", text: "Výlet Puno → Colca → Arequipa (Pachakutik Tours): Lagunillas, vikuňe v rezervácii Aguada Blanca, vyhliadka na sopky Patapampa (4 910 m). Poobede termály Chacapi v Chivay. Spíme v Pozo del Cielo.", privText: "Vyzdvihnutie pri Sol Plaza Hotel 6:00–6:15. Hotovosť: vstup do Colcy 70 soles/os., termály 15 soles, obedy. V Chivay nie je bankomat.", tags: ["🚐 6:00 Puno"] },
+  { date: "2026-12-07", label: "Po 7.12.", place: "Colca → Arequipa", text: "Ráno kondory na Cruz del Cóndor, vyhliadky a dedinky Yanque a Maca, obed v Chivay, potom do Arequipy (príchod ~17:00).", privText: "Vyzdvihnutie v hoteli 6:30–6:50. Výlet končí na Calle Zela, 2 min pešo od Los Andes B&B." },
   { date: "2026-12-08", label: "Ut 8.12.", place: "Arequipa", text: "Kláštor Santa Catalina, Plaza de Armas, Museo Santuarios Andinos, večer picantería. Sviatok, možné procesie." },
   { date: "2026-12-09", label: "St 9.12.", place: "Arequipa", text: "Oddychový deň: vyhliadka Yanahuara, trh San Camilo, Mundo Alpaca." },
   { date: "2026-12-10", label: "Št 10.12.", place: "Arequipa → Lima", text: "Let do Limy, poobede Barranco a západ slnka, večer slávnostná večera.", tags: ["✈ 11:25 AQP → 13:00 LIM"] },
@@ -126,7 +117,7 @@ const TODO = [
     group: "Lety",
     items: [
       { text: "Dlhé lety Viedeň ⇄ Lima", note: "Air France", done: true },
-      { text: "Let Lima → Cusco, 28.11.", note: "LATAM LA2130 8:05 → 9:30", done: true },
+      { text: "Let Lima → Cusco, 28.11.", note: "LATAM LA2200 21:10 → 22:30 (prebookované z LA2130)", done: true },
       { text: "Let Arequipa → Lima, 10.12.", note: "LATAM LA2124 11:25 → 13:00", done: true },
     ],
   },
@@ -136,7 +127,7 @@ const TODO = [
       { text: "Vstupenky na Machu Picchu, 1.12.", note: "1-A Montaña 7:00 a 3-B 12:00, 2 osoby", done: true },
       { text: "Vlak Ollantaytambo → Aguas Calientes, 30.11.", note: "PeruRail Vistadome 73P, 12:55 → 14:25", done: true },
       { text: "Vlak Aguas Calientes → Cusco (San Pedro), 1.12.", note: "PeruRail Expedition 32, 16:43 → 21:23", done: true },
-      { text: "Bus Consettur hore k Machu Picchu", note: "kúpiť 30.11. poobede na pokladni v Aguas Calientes (Av. Hermanos Ayar, pri Horizonte) · spiatočný ~24 USD/os. · s pasom" },
+      { text: "Bus Consettur hore k Machu Picchu", note: "kúpené na mieste v Aguas Calientes", done: true },
       { text: "Veľká batožina z údolia do Cusca", note: "berieme do vlaku; doplatok za batoh do 23 kg: 30.11. ~10 USD, 1.12. ~25 USD za kus (dá sa aj vopred na perurail.com/es/equipaje)", done: true },
     ],
   },
@@ -144,7 +135,7 @@ const TODO = [
     group: "Keď príde Evin nový pas",
     items: [
       { text: "Air France: vložiť číslo nového pasu", note: "hotové 20.11., overiť pri check-ine 25.11.", done: true },
-      { text: "LATAM (oba lety): nové číslo pasu", note: "pri online check-ine: LA2130 od 26.11. 14:05 nášho času, LA2124 od 8.12. 11:25 v Peru" },
+      { text: "LATAM Arequipa → Lima: nové číslo pasu", note: "pri online check-ine LA2124 od 8.12. 11:25 v Peru (let do Cusca už letený)" },
       { text: "Tuboleto: jeden e-mail za oboch", note: "čísla pasov opravené v systéme, meno ostáva Kubackova – Eva vysvetlí pri vstupe", done: true },
       { text: "Stiahnuť nové lístky Machu Picchu", note: "stiahnuté a skontrolované 23.11., nahraté na Drive", done: true },
       { text: "PeruRail: zmena mena a pasu pre Evu", note: "hotovo 22.11. – nové lístky na Eva Paska prišli e-mailom", done: true },
@@ -154,7 +145,7 @@ const TODO = [
   {
     group: "Ubytovanie",
     items: [
-      { text: "Lima pri letisku (27.11.)", note: "A y J Familia · s odvozom z/na letisko", done: true },
+      { text: "Lima pri letisku (27.11.)", note: "zrušené zadarmo – noc v Paríži (meškanie Air France)", done: true },
       { text: "Posvätné údolie, 2 noci", note: "Ollantaytambo · Picaflor Tambo Guest House", done: true },
       { text: "Picaflor Tambo: správa (WhatsApp)", note: "transfer potvrdený, batohy berieme sami · ostáva odpísať výber výletu 29.11.", done: true },
       { text: "Aguas Calientes, 1 noc (30.11.)", note: "Hotel Horizonte, Booking.com", done: true },
@@ -163,8 +154,8 @@ const TODO = [
       { text: "Cusco B&B: správa cez Booking", note: "neskorý check-in 1.12. schválený", done: true },
       { text: "Cusco B&B: balíček na cestu 4.12.", note: "dohodneme sa osobne na mieste (zraz 5:40)", done: true },
       { text: "Puno, 2 noci", note: "Sol Plaza Hotel · obe noci v Pune, nie Amantaní", done: true },
-      { text: "Chivay, 1 noc" },
-      { text: "Arequipa, 3 noci" },
+      { text: "Chivay, 1 noc", note: "Pozo del Cielo, v cene výletu Pachakutik", done: true },
+      { text: "Arequipa, 3 noci", note: "Los Andes Bed & Breakfast, Calle La Merced 123", done: true },
       { text: "Lima Miraflores / Barranco, 1 noc" },
       { text: "Viedeň, 1 noc (12.12.)", note: "spíme u rodiny", done: true },
     ],
@@ -172,11 +163,12 @@ const TODO = [
   {
     group: "Presuny a výlety",
     items: [
-      { text: "Transfer Cusco letisko → Posvätné údolie (28.11.)", note: "Picaflor, 60 USD, platí sa pri check-ine · LA2130", done: true },
-      { text: "Šofér na výlet Chinchero, Moray, Maras (29.11.)", note: "Picaflor: šofér 120 USD alebo so sprievodcom 210 USD – rozhodnúť a odpísať" },
+      { text: "Transfer Cusco letisko → Posvätné údolie (28.11.)", note: "Picaflor, 60 USD · presunuté na večerný let LA2200", done: true },
+      { text: "Šofér na výlet Chinchero, Moray, Maras (29.11.)", note: "Picaflor, šofér 120 USD", done: true },
       { text: "Turistický bus Cusco → Puno (4.12.)", note: "Inka Express #916497 · zraz 5:40, odchod 6:10 · Av. Alameda Pachacútec 499-B", done: true },
       { text: "Výlet loďou Uros + Taquile (5.12.)" },
-      { text: "Bus / tour Puno → Colca → Arequipa (6.–7.12.)" },
+      { text: "Bus / tour Puno → Colca → Arequipa (6.–7.12.)", note: "Pachakutik Tours, Pozo del Cielo, 2 × 100 USD · zaplatiť 50 % cez platobný link, zvyšok v hotovosti", done: true },
+      { text: "Rainbow Mountain (3.12.)", note: "Rainbow Mountain Travels, 49 USD/os.", done: true },
     ],
   },
   {
@@ -189,9 +181,9 @@ const TODO = [
       { text: "Potvrdenie Hotel Horizonte", done: true },
       { text: "Kópia sobášneho listu", done: true },
       { text: "Scany pasov (Evin nový + Michalov) a Michalov občiansky", note: "pre prípad straty", done: true },
-      { text: "Boarding pass LATAM Lima → Cusco", note: "po online check-ine" },
+      { text: "Boarding pass LATAM Lima → Cusco", note: "letené, netreba", done: true },
       { text: "Let Arequipa → Lima", note: "boarding pass po check-ine" },
-      { text: "Lístky na bus Consettur", note: "keď kúpime" },
+      { text: "Lístky na bus Consettur", note: "použité, netreba", done: true },
       { text: "Ostatné ubytovania, busy a výlety", note: "priebežne · poistenie už je na Drive" },
     ],
   },
@@ -731,7 +723,7 @@ function Tags({ tags }) {
 
 function Route({ full, today }) {
   const now = currentStop(today);
-  const nights = STOPS.slice(0, -1).reduce((s, x) => s + x.nights, 0);
+  const nights = STOPS.filter((x) => !x.notPeru).reduce((s, x) => s + x.nights, 0);
   return (
     <Section
       id="prehlad"

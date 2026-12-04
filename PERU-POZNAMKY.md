@@ -252,3 +252,79 @@ Hotové navyše: Picaflor Tambo, Cusco B&B, Sol Plaza Puno, bus Inka Express Cus
   Miesta sme vopred nevyberali – pri check-ine sa dajú vybrať štandardné miesta zadarmo, preto check-in čím skôr, aby sme sedeli spolu
   (dlhý let CDG → LIM má rad 3-3-3, ideálne okno + stred). Pri check-ine overiť Evin nový pas. Spiatočný let: check-in od 10.12. 13:20 v Lime.
   V ten istý deň (26.11.) od 14:05 aj LATAM LA2130.
+
+- **27. 11. 2026:** ⚠️ **Meškanie Air France:** VIE → CDG posunutý z 6:15 na **10:45**, prestup na CDG → LIM 27. 11. nestihneme.
+  AF nás automaticky prebookoval na **AF500, So 28. 11., CDG 10:10 → LIM 16:55** (noc v Paríži). Dôsledky: prepadá noc v Lime 27.–28.,
+  **LATAM LA2130 (28. 11. 8:05) nestihneme** (samostatná letenka, AF za ňu nezodpovedá), prvá noc v Picaflor (nevratná) a transfer 28. 11.
+  Plán (návrh Claude): skúsiť u AF skorší príchod (napr. cez Madrid s nočným letom do Limy), inak: hotel + jedlo v Paríži platí AF,
+  LATAM presunúť na ráno 29. 11., v Lime ešte 1 noc (28.–29.), Picaflor: transfer z letiska 29. 11. spojiť s výletom Chinchero–Moray–Maras.
+  Nárok EU261: **600 € na osobu** (príchod > 4 h neskôr, > 3 500 km), účtenky schovať, extra náklady cez AF (Montreal) alebo poistku.
+- **27. 11. 2026:** ostávame pri AF500 (So 28. 11. CDG 10:10 → LIM 16:55). Zvažujeme **večerný let Lima → Cusco 19:25 → 20:45** v ten istý deň
+  namiesto noci v Lime. Claude: dobrý nápad, ak AF500 nebude meškať (na prestup ~2,5 h vrátane imigrácie, kufrov a odovzdania batožiny,
+  samostatné letenky = žiadna ochrana). Potom rovno do Picaflor (~1,5 h autom, príchod ~23:00), prvá zaplatená noc nepríde nazmar.
+  Ak to nestihneme: hotel oproti letisku v Lime + ranný let 29. 11.
+- **27. 11. 2026:** našli sme nočnú trasu **VIE 19:45 → MAD 22:55 (LA1637/Iberia), MAD 0:40 → LIM 6:35 So 28. 11. (LA2485)**.
+  Claude: oplatí sa skúsiť to u Air France (EU261 čl. 8 = presmerovanie aj cez iné aerolinky), AF500 ostáva ako záloha, nič nerušiť.
+  Pri prílete 6:35 je LA2130 (8:05) príliš tesný → presunúť na neskorší ranný let do Cusca. Nárok na 600 €/os. ostáva.
+- **27. 11. 2026:** AF (chat cez Zprávy Apple) ponúkol **IB796 27. 11. VIE 19:45 → MAD 22:55 + IB123 28. 11. MAD 0:10 → LIM 6:25**.
+  Claude: brať, ale len po vystavení nových letenkiek (e-tickety), s batožinou odbavenou až do Limy a so zachovaným spiatočným letom.
+  Prestup v Madride 1 h 15 min (T4 → T4S, pasová kontrola) je tesný, ale na jednej letenke, takže zmeškanie rieši Iberia.
+  Potom: nelietať AF1239 o 10:45, LATAM LA2130 (8:05) presunúť na neskorší ranný let, hotel v Lime 27.–28. zrušiť, Picaflor posunúť čas transferu.
+- **27. 11. 2026:** **ROZHODNUTÉ:** Madrid nie (prestup 1 h 15 min priveľké riziko), ostávame na **AF500 28. 11. CDG 10:10 → LIM 16:55**.
+  V Lime nespíme, letíme hneď **večer 28. 11. Lima → Cusco 19:25 → 20:45** a rovno do Picaflor (~23:00). Zvyšok plánu bez zmeny.
+  Vouchery na hotel a jedlo v Paríži: AF chat nevedel, pýtať sa na CDG pri transferovej prepážke Air France.
+  Treba sa ozvať: LATAM (LA2130 → večerný let), hotel v Lime A y J Familia (zrušiť 27.–28.), Picaflor (transfer 28. 11. ~21:00 namiesto 9:30).
+  Preplatenie: EU261 600 €/os. + hotel/jedlo/transfer v Paríži (účtenky); hotel v Lime a doplatok za LATAM len ako škoda
+  (Montreal, AF to môže odpočítať zo 600 €) alebo cez poistku Union – všetko dokladovať.
+- **27. 11. 2026:** ✅ hotel v Lime (A y J Familia, 27.–28. 11.) **zrušený zadarmo**. LATAM: zmena LA2130 na večerný let 28. 11. sa dá cez „Change your flight date“ (Basic tarifa), pozeráme cenu.
+- **27. 11. 2026 večer:** sme v **Paríži v hoteli od Air France** (ubytovanie zabezpečili). Zajtra AF500 CDG 10:10 → LIM 16:55.
+  LATAM: vyberáme **21:10 → 22:30** (Basic, ~38,96 €/os. doplatok; 19:50 bolo natesno, 22:00 príliš neskoro). Zmena sa už nedá meniť.
+  Ďalej: napísať Picaflor (už pripravili šoféra na 28. 11. 9:30) – nový čas príletu 22:30, príchod ~0:30. Michal pošle ich správy z Bookingu a WhatsAppu.
+- **27. 11. 2026:** nový let do Cusca: **LATAM LA2200, So 28. 11., Lima 21:10 → Cusco 22:30** (A320, Basic, doplatok ~48,40 €/os.).
+  Po zmene overiť v „Mis viajes“, že ostali dokúpené kufre 2 × 23 kg.
+- **27. 11. 2026:** ✅ LATAM prebookovaný na **LA2200 (28. 11. 21:10 → 22:30)**. Picaflor WhatsApp **+51 951 212 734** (recepcia) poslal detaily
+  transferu ešte na LA2130 9:30: šofér **Fortunato Apaza**, sivý Xpander **X5S-099**, čaká pri východe z domácich príletov s menovkou,
+  platí sa na recepcii (hotovosť aj karta bez príplatku). Posielame im zmenu na LA2200 / 22:30 (WhatsApp + krátko aj cez Booking).
+- **28. 11. 2026:** ✅ Picaflor potvrdil nový transfer (LA2200, prílet 22:30), recepcia 24 h, neskorý check-in OK.
+  **Výlet 29. 11.: rozhodnuté – súkromný šofér za 120 USD** (bez sprievodcu), Chinchero + Moray + Maras, obed Inkasal. Žiadame neskorší štart (~10:00).
+- **29. 11. 2026:** v Ollantaytambe, šofér zaplatený, výlet Chinchero → Moray → (obed Inkasal) → Maras, ~7–8 h. Soles ešte nemáme →
+  pred odchodom zameniť ~100–130 USD v zmenárni pri Plaza de Armas (lacnejšie než ATM s poplatkom). Hotovosť: vstupy 2 × 90 soles,
+  obed, toalety (1 sol), drobné, prepitné šoférovi. **Boleto Turístico parcial (Circuito III) platí 2 dni** a pokrýva aj pevnosť
+  Ollantaytambo → lístok schovať na zajtra ráno (30. 11., pred vlakom 12:55).
+- **29. 11. 2026 večer:** v bankomate v Ollantaytambe vybraté 300 soles (poplatok 25 soles, viac sa nedalo), ostáva ~60 soles.
+  Obed aj večera kartou. Plán hotovosti: do Cusca vystačí 60 soles + USD (Consettur 24 USD/os. platiť v USD alebo kartou,
+  batohy vo vlaku cez USD/kartu). V Aguas Calientes nevyberať (drahé bankomaty, často prázdne). **V Cusku zameniť USD
+  v zmenárni (Av. El Sol) / väčší výber naraz** na Cusco + Puno + Colca (~800–1 000 soles).
+  Nevybavené: loď Uros + Taquile (5. 12.), **Colca tour + noc v Chivay (6.–7. 12.)**, Arequipa 3 noci (7.–10. 12., 8. 12. sviatok),
+  Lima 1 noc (10.–11. 12.), LATAM check-in LA2124 od 8. 12. 11:25.
+- **30. 11. 2026:** v Aguas Calientes. **Rozhodnuté: Colca rovno z Puna** – 2-dňový výlet Puno → Colca (noc v Chivay) → Arequipa
+  (6.–7. 12.), nie výlet z Arequipy (aklimatizácia, Colca je po ceste, v Arequipe ostanú celé 3 dni).
+  Možnosti (ceny z webov, overiť): **Pachakutik Tours** od 85 USD/os. (2* hotel Chivay) / 95 USD (3*), WhatsApp +51 940 886 674;
+  **Inka Express** od 140 USD/os. (hotel El Refugio / Pozo del Cielo / Colca Llaqta, obed, odvoz do hotela v Arequipe ~17:30),
+  WhatsApp +51 940 201 693, rezervácia cez WeTravel; **Colca Tours Peru** 55 USD/os. len bus + sprievodca, hotel v Chivay sami.
+  Zvlášť vždy: vstup Colca 70 soles/os. v hotovosti, termály ~15 soles, obedy/večera. Vyzdvihnutie v Pune ~6:00, Arequipa ~17:00–17:30.
+- **2. 12. 2026:** v Cusku. ✅ Museo Inka + Museo Machu Picchu Casa Concha navštívené, ✅ hotovosť vybraná (~800–1 000 soles na Cusco + Puno + Colca).
+  Zvažujeme na **3. 12. Rainbow Mountain** cez agentúru **Rainbow Mountain Travels** (veľká, dobré hodnotenia; Michal osobne v kancelárii): **49 USD/os.**,
+  vyzdvihnutie pri hoteli (~3:30–4:00), raňajky + obed + vstup v cene. Claude: cena v poriadku (bežne ~35–50 USD, lacnejšie často bez vstupu ~25 soles).
+  Predpoveď na 3. 12.: hore 100 % zamračené, dážď 45 % ráno → 80 % na obed. 4. 12. zraz na bus 5:40.
+- **2. 12. 2026:** ✅ **ROZHODNUTÉ: 3. 12. Rainbow Mountain** s Rainbow Mountain Travels, 49 USD/os., vyzdvihnutie ráno pri hoteli,
+  raňajky + obed + vstup v cene, **Červené údolie nie je v cene** (platí sa na mieste). Večer 2. 12. zbaliť sa na Puno,
+  v B&B dohodnúť balíček a taxík na 4. 12. ~5:20. Ďalej sa rieši: Colca (6.–7. 12.) → Uros + Taquile (5. 12.) → Arequipa → Lima.
+- **2. 12. 2026:** ⚠️ **Dve rôzne firmy „Inka Express“:** náš bus Cusco → Puno (#916497) je **inkaexpress.com** (Alameda Pachacuteq 499, WhatsApp +51 908 849 544),
+  Colcu nerobia. Colca tour Puno → Arequipa 2D/1N je **inkaexpressbus.com** (Calle Hospital 885, WhatsApp +51 940 201 693) – iná firma / aspoň nepreukázateľne tá istá.
+  Colca porovnanie: Inka Express Bus od 140 USD (El Refugio / Pozo del Cielo / Colca Llaqta, obed 1. deň v cene, Puno 6:00–6:15 → Arequipa ~17:30, zmeny do 72 h);
+  Pachakutik Puno → Arequipa od ~85 USD (2*) / ~99 USD (3*), obedy, vstup 70 soles a termály 15 soles zvlášť.
+  Správny link Pachakutik: pachakutiktours.com/en/arequipa/2-day-colca-canyon-tour-from-puno-to-arequipa/. Píšeme obom na WhatsApp (bez lode).
+- **2. 12. 2026:** ✅ správy odoslané na WhatsApp (Inka Express Bus + Pachakutik), čaká sa na odpovede.
+- **2. 12. 2026 17:33:** Pachakutik (Yoana) odpísal: 6.–7. 12. Puno → Colca → Arequipa **voľné**. Hotely v Chivay: Pandora 2*, Vita alebo Colca Canyon 3*, **Pozo del Cielo 3***; všade súkromná izba + raňajky 2. deň. Ceny zatiaľ nepovedali.
+- **2. 12. 2026:** Pachakutik poslal PDF (Downloads/ES-Tour Cañon del Colca Puno - Arequipa 2D.pdf): **Pandora 2* 85 USD** (kúrenie neuvedené),
+  **Vita / Colca Canyon 3* 95 USD**, **Pozo del Cielo 3* 100 USD** (kúrenie, bufet) – na osobu. Vyzdvihnutie Puno 6:00–6:15, Arequipa ~17:00.
+  V cene: doprava, dvojjazyčný sprievodca, kyslík, hotel, raňajky 2. deň. **Zvlášť v hotovosti:** Colca 70 soles/os. (nie je v cene nikde),
+  termály 15 soles, obedy oba dni od 35 soles/os. **V Chivay nie je bankomat.** Deň 1 a deň 2 = iné auto aj sprievodca.
+  **Veľké batohy treba vopred nahlásiť.** Odhad Pozo del Cielo ~145 USD/os. spolu vs. Inka Express Bus ~170 USD/os. Čaká sa na Inka Express Bus.
+- **2. 12. 2026:** ✅ **Arequipa zarezervovaná:** **Los Andes Bed & Breakfast**, Calle La Merced 123 (2 bloky od Plaza de Armas), **7.–10. 12.** (3 noci), Booking, hodnotenie 9,2 (2 599), check-in 12:00–23:30, check-out 4:00–11:00, má letiskový transfer. Cena a storno zatiaľ nezapísané.
+- **2. 12. 2026 večer:** Inka Express Bus (Gabriel) odpísal: door-to-door Puno → Arequipa, za osobu pri izbe s manželskou posteľou:
+  **El Refugio 170 USD**, **Pozo del Cielo 150 USD**, **Colca Llaqta 140 USD**. V cene: vyzdvihnutie, doprava, sprievodca, noc v Chivay,
+  **obed formou bufetu oba dni**, odvoz k hotelu v Arequipe. Vstup do Colcy nie je v cene (termály nespomenuli). Platba kartou v USD cez WeTravel.
+  Porovnanie s rovnakým hotelom (Pozo del Cielo): Pachakutik 100 USD + 2 obedy + termály ≈ ~126 USD vs. Inka Express Bus 150 USD → ~25 USD/os. lacnejší Pachakutik.
+- **3. 12. 2026:** Pachakutik potvrdil rezerváciu (Pozo del Cielo, 6.–7. 12.): veľké batohy OK, vyzdvihnutie pri Sol Plaza Hotel (čas ešte pošlú), výlet končí na **Calle Zela**, pol bloku od Plaza de Armas, ~2 min pešo od Los Andes B&B (pešia zóna, autom nevojdú). Platba: **50 % kartou cez platobný link, zvyšok v hotovosti**. Storno zatiaľ neodpovedali.
