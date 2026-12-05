@@ -328,3 +328,7 @@ Hotové navyše: Picaflor Tambo, Cusco B&B, Sol Plaza Puno, bus Inka Express Cus
   **obed formou bufetu oba dni**, odvoz k hotelu v Arequipe. Vstup do Colcy nie je v cene (termály nespomenuli). Platba kartou v USD cez WeTravel.
   Porovnanie s rovnakým hotelom (Pozo del Cielo): Pachakutik 100 USD + 2 obedy + termály ≈ ~126 USD vs. Inka Express Bus 150 USD → ~25 USD/os. lacnejší Pachakutik.
 - **3. 12. 2026:** Pachakutik potvrdil rezerváciu (Pozo del Cielo, 6.–7. 12.): veľké batohy OK, vyzdvihnutie pri Sol Plaza Hotel (čas ešte pošlú), výlet končí na **Calle Zela**, pol bloku od Plaza de Armas, ~2 min pešo od Los Andes B&B (pešia zóna, autom nevojdú). Platba: **50 % kartou cez platobný link, zvyšok v hotovosti**. Storno zatiaľ neodpovedali.
+- **4. 12. 2026:** Pachakutik poslal odkaz na platbu: Tour Cañón del Colca desde Puno 2D, 6.–7. 12., 6:00–17:00, 2 os., vyzdvihnutie Sol Plaza Hotel 6:00–6:15,
+  **teraz 100 USD kartou (50 %)**, **zvyšok 100 USD v hotovosti v dolároch pri vyzdvihnutí** 6. 12. Hotel Pozo del Cielo v súhrne neuvedený (dohodnutý v chate).
+- **4. 12. 2026:** ✅ loď Uros + Taquile na 5. 12. vybavená (detaily zatiaľ nemáme). Sme v buse Inka Express do Puna.
+- **4. 12. 2026:** ✅ **Colca zaplatená:** 100 USD cez Izipay (potvrdenie v e-maile). Doplatok **100 USD v hotovosti v dolároch** pri vyzdvihnutí 6. 12. o 6:00–6:15 pri Sol Plaza Hotel.
